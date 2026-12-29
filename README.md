@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # BIT Week 1 Learning and Evidence Project
 
 This repository is a beginner-friendly, evidence-led record of Week 1 activities for three BIT Open Hiring Challenges. It contains baseline assessments, Python practice, environment checks, command-line tasks, learning logs, and instructions for collecting genuine evidence.
@@ -36,3 +37,6 @@ Do not push this project or make a repository public without explicit permission
 ## GitHub repository preparation
 
 Create one repository for all three domains. Before the first commit, review `git status`, confirm `.gitignore`, remove any private evidence, and decide whether the repository should be private. No remote repository has been created and nothing has been published by this project setup.
+=======
+# Open_Hiring_Challenge
+>>>>>>> fcfe63ea3dc73a5edc595d31d02a7c6015b95464
