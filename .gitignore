@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code local settings
+.vscode/
+
+# Local/private student submission data and raw evidence
+Reports/student_details.local.md
+Reports/Baseline_Results.md
+**/student_response.md
+**/results.md
+Evidence/**/*
+!Evidence/Domain_1/
+!Evidence/Domain_2/
+!Evidence/Domain_3/
+!Evidence/Domain_1/README.md
+!Evidence/Domain_2/README.md
+!Evidence/Domain_3/README.md
+
+# OS files
+Thumbs.db
+Desktop.ini
